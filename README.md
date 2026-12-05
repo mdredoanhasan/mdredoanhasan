@@ -1,10 +1,14 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdredoanhasan/mdredoanhasan/main/assets/github%20cover%20photo.png" alt="Redoan Hasan - Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Redoan%20Hasan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Web%20Developer&descSize=20&descAlignY=58" alt="Redoan Hasan - Full Stack Web Developer" width="100%" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Redoan Hasan</h1>
+<p align="center">
+  <a href="https://github.com/mdredoanhasan">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=520&lines=Building+modern+web+apps+with+Next.js;React+%7C+Node.js+%7C+TypeScript+%7C+MongoDB;Turning+ideas+into+real+projects" alt="Typing animation" />
+  </a>
+</p>
 
-<h3 align="center">Full Stack Web Developer from Bangladesh 🇧🇩</h3>
+<h3 align="center">Hi 👋, I'm a Full Stack Web Developer from Bangladesh 🇧🇩</h3>
 
 <p align="center">
   <a href="https://portfoliowebsite-lilac-five.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -54,6 +58,34 @@ I'm a full stack web developer and ECE student who loves turning ideas into real
 
 ---
 
+## 📂 Featured Projects
+
+### 📚 BookNook
+A small online library where users can add a book, borrow a book and return a book. Includes private routes, Google sign-in, a "My Books" dashboard with edit/delete, and a JWT-secured Express API.
+
+<a href="https://book-nook-client-fawn.vercel.app">
+  <img src="https://image.thum.io/get/width/1000/crop/650/https://book-nook-client-fawn.vercel.app" alt="BookNook preview" width="100%" />
+</a>
+
+**Stack:** Next.js · Tailwind CSS · shadcn/ui · Better Auth · Express.js · MongoDB
+
+[🔗 Live Demo](https://book-nook-client-fawn.vercel.app) · [💻 Client Repo](https://github.com/mdredoanhasan/A8-BookNook) · [⚙️ Server Repo](https://github.com/mdredoanhasan/A8-BookNook-Server)
+
+### 🎓 MentorLagbe
+A role-based tuition marketplace for Students, Tutors and Admins, with tuition browsing, secure authentication and payments.
+
+<a href="https://mentor-lagbe-client-beta.vercel.app">
+  <img src="https://image.thum.io/get/width/1000/crop/650/https://mentor-lagbe-client-beta.vercel.app" alt="MentorLagbe preview" width="100%" />
+</a>
+
+**Stack:** Next.js · TypeScript · Tailwind CSS · shadcn/ui · Express.js · MongoDB · Better Auth · JWT · Stripe
+
+[🔗 Live Demo](https://mentor-lagbe-client-beta.vercel.app) · [💻 Client Repo](https://github.com/mdredoanhasan/A-9-MentorLagbe-client) · [⚙️ Server Repo](https://github.com/mdredoanhasan/A-9-MentorLagbe-Server)
+
+> More projects are available on my [repositories page](https://github.com/mdredoanhasan?tab=repositories).
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -73,3 +105,7 @@ I'm open to learning opportunities, collaborations and junior full stack roles. 
 </p>
 
 <p align="center"><i>⭐ If you like my work, consider giving a star to my repositories!</i></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=100&section=footer" alt="Footer" width="100%" />
+</p>
