@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdredoanhasan/mdredoanhasan/main/assets/diff-04-dev-errors-float.svg" alt="Redoan Hasan - Full Stack Web Developer" width="100%" />
+  <img src="https://raw.githubusercontent.com/mdredoanhasan/mdredoanhasan/main/assets/diff-04-dev-errors-quick.svg" alt="Redoan Hasan - Full Stack Web Developer" width="100%" />
 </p>
 
 <p align="center">
