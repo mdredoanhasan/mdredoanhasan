@@ -1,20 +1,52 @@
+<!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Redoan%20Hasan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Web%20Developer&descSize=20&descAlignY=58" alt="Redoan Hasan - Full Stack Web Developer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:1e3a8a,100:2563eb&height=240&section=header&text=Redoan%20Hasan&fontSize=60&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Full%20Stack%20Web%20Developer%20%E2%80%A2%20React%20%E2%80%A2%20Next.js%20%E2%80%A2%20Node.js&descSize=18&descAlignY=62" alt="Redoan Hasan - Full Stack Web Developer" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/mdredoanhasan">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=520&lines=Building+modern+web+apps+with+Next.js;React+%7C+Node.js+%7C+TypeScript+%7C+MongoDB;Turning+ideas+into+real+projects" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=45&lines=Hi+%F0%9F%91%8B+I'm+Redoan+Hasan+from+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9;I+build+full+stack+web+apps+end-to-end;Next.js+%7C+React+%7C+Node.js+%7C+TypeScript+%7C+MongoDB;Auth%2C+REST+APIs%2C+dashboards+and+clean+UI;Open+to+junior+roles+and+internships+%F0%9F%9A%80" alt="Typing animation" />
   </a>
 </p>
 
-<h3 align="center">Hi 👋, I'm a Full Stack Web Developer from Bangladesh 🇧🇩</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-22c55e?style=for-the-badge&logo=statuspage&logoColor=white" alt="Open to work" />
+  <img src="https://img.shields.io/badge/Location-Bangladesh-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=mdredoanhasan&label=Profile%20Views&color=2563eb&style=for-the-badge" alt="Profile views" />
+</p>
 
 <p align="center">
-  <a href="https://portfoliowebsite-lilac-five.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfoliowebsite-lilac-five.vercel.app"><img src="https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/md-redoan-hasan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:redoanhasan02@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:redoanhasan02@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+<p align="center">
+  <b>
+    <a href="#-quick-look">Quick Look</a> •
+    <a href="#-featured-projects">Projects</a> •
+    <a href="#-tech-stack">Tech Stack</a> •
+    <a href="#-github-stats">Stats</a> •
+    <a href="#-lets-connect">Contact</a>
+  </b>
+</p>
+
+---
+
+## ⚡ Quick Look
+
+> Short on time? Here is everything in 20 seconds.
+
+| | |
+|---|---|
+| 👨‍💻 **Role** | Full Stack Web Developer |
+| 🧰 **Main stack** | React · Next.js · Node.js · TypeScript · MongoDB |
+| 🎓 **Education** | BSc in ECE, Institute of Science and Technology |
+| 🏆 **Top projects** | [BookNook](#-booknook) · [MentorLagbe](#-mentorlagbe) |
+| 🔐 **I can build** | Authentication (Better Auth, JWT, Google sign-in), role-based dashboards, REST APIs, payments |
+| 🚀 **Deployment** | All projects are live on Vercel |
+| 🗣️ **Languages** | Bangla (native), English, Hindi |
+| 📫 **Contact** | redoanhasan02@gmail.com |
 
 ---
 
@@ -22,67 +54,75 @@
 
 I'm a full stack web developer and ECE student who loves turning ideas into real, working products. I started with HTML, CSS, Tailwind, JavaScript and TypeScript, and today I build modern, scalable web applications with **React**, **Next.js**, **Node.js** and **MongoDB**.
 
-- 🔭 Building full stack projects with Next.js, Express and MongoDB
-- 🌱 Currently going deeper into **Next.js** and authentication
-- 🎓 BSc in Electrical & Communication Engineering, Institute of Science and Technology
-- 📫 Reach me at **redoanhasan02@gmail.com**
-
----
-
-## 🛠️ Tech Stack
-
-**Frontend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Better Auth](https://img.shields.io/badge/Better_Auth-000000?style=flat-square&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+```js
+const redoan = {
+  role: "Full Stack Web Developer",
+  from: "Bangladesh 🇧🇩",
+  frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+  backend: ["Node.js", "Express.js", "MongoDB"],
+  currentlyLearning: ["Advanced Next.js", "Authentication & security"],
+  lookingFor: "Junior full stack roles & internships",
+  funFact: "I ship my projects live, not just on localhost 🚀",
+};
+```
 
 ---
 
 ## 📂 Featured Projects
 
 ### 📚 BookNook
-A small online library where users can add a book, borrow a book and return a book. Includes private routes, Google sign-in, a "My Books" dashboard with edit/delete, and a JWT-secured Express API.
 
 <a href="https://book-nook-client-fawn.vercel.app">
   <img src="https://image.thum.io/get/width/1000/crop/650/https://book-nook-client-fawn.vercel.app" alt="BookNook preview" width="100%" />
 </a>
 
-**Stack:** Next.js · Tailwind CSS · shadcn/ui · Better Auth · Express.js · MongoDB
+A small online library: **add a book, borrow a book, return a book.**
+
+- 🔒 Private routes and Google sign-in
+- 📖 Public books grid, book details and "New Arrivals"
+- 🗂️ "My Books" dashboard with edit and delete
+- 🛡️ JWT-secured Express API
+
+**Stack:** `Next.js` `Tailwind CSS` `shadcn/ui` `Better Auth` `Express.js` `MongoDB`
 
 [🔗 Live Demo](https://book-nook-client-fawn.vercel.app) · [💻 Client Repo](https://github.com/mdredoanhasan/A8-BookNook) · [⚙️ Server Repo](https://github.com/mdredoanhasan/A8-BookNook-Server)
 
+<br />
+
 ### 🎓 MentorLagbe
-A role-based tuition marketplace for Students, Tutors and Admins, with tuition browsing, secure authentication and payments.
 
 <a href="https://mentor-lagbe-client-beta.vercel.app">
   <img src="https://image.thum.io/get/width/1000/crop/650/https://mentor-lagbe-client-beta.vercel.app" alt="MentorLagbe preview" width="100%" />
 </a>
 
-**Stack:** Next.js · TypeScript · Tailwind CSS · shadcn/ui · Express.js · MongoDB · Better Auth · JWT · Stripe
+A role-based tuition marketplace connecting students and tutors.
+
+- 👥 Three roles: Student, Tutor and Admin
+- 🔎 Browse tuitions with a clean card layout
+- 💳 Stripe payments and ImgBB image uploads
+- 🔐 Better Auth and JWT authentication
+
+**Stack:** `Next.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `Express.js` `MongoDB` `Better Auth` `JWT` `Stripe`
 
 [🔗 Live Demo](https://mentor-lagbe-client-beta.vercel.app) · [💻 Client Repo](https://github.com/mdredoanhasan/A-9-MentorLagbe-client) · [⚙️ Server Repo](https://github.com/mdredoanhasan/A-9-MentorLagbe-Server)
 
-> More projects are available on my [repositories page](https://github.com/mdredoanhasan?tab=repositories).
+> More projects are on my [repositories page](https://github.com/mdredoanhasan?tab=repositories).
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nextjs,nodejs,express,mongodb,git,github,vercel,figma&perline=7" alt="Tech stack icons" />
+</p>
+
+| Area | Technologies |
+|---|---|
+| **Frontend** | HTML5, CSS3, Tailwind CSS, JavaScript, TypeScript, React, Next.js, shadcn/ui |
+| **Backend** | Node.js, Express.js, REST APIs |
+| **Database** | MongoDB |
+| **Auth & Payments** | Better Auth, JWT, Google OAuth, Stripe |
+| **Tools** | Git, GitHub, Vercel, Figma |
 
 ---
 
@@ -93,13 +133,22 @@ A role-based tuition marketplace for Students, Tutors and Admins, with tuition b
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdredoanhasan&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mdredoanhasan&theme=react-dark&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+</p>
+
 ---
 
 ## 🤝 Let's Connect
 
-I'm open to learning opportunities, collaborations and junior full stack roles. Feel free to reach out!
+I'm open to junior full stack roles, internships and collaborations. If something here caught your eye, I'd love to talk!
 
-<p>
+<p align="center">
+  <a href="mailto:redoanhasan02@gmail.com"><img src="https://img.shields.io/badge/Email-redoanhasan02@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/md-redoan-hasan"><img src="https://img.shields.io/badge/LinkedIn-md--redoan--hasan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
+<p align="center">
   <a href="https://www.facebook.com/share/1bwp88jury/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
   <a href="https://www.instagram.com/mdredoan_hasan"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
@@ -107,5 +156,5 @@ I'm open to learning opportunities, collaborations and junior full stack roles. 
 <p align="center"><i>⭐ If you like my work, consider giving a star to my repositories!</i></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=100&section=footer" alt="Footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:1e3a8a,100:2563eb&height=120&section=footer&animation=fadeIn" alt="Footer" width="100%" />
 </p>
