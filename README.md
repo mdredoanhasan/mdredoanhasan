@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:1e3a8a,100:2563eb&height=240&section=header&text=Redoan%20Hasan&fontSize=60&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Full%20Stack%20Web%20Developer%20%E2%80%A2%20React%20%E2%80%A2%20Next.js%20%E2%80%A2%20Node.js&descSize=18&descAlignY=62" alt="Redoan Hasan - Full Stack Web Developer" width="100%" />
+  <img src="https://raw.githubusercontent.com/mdredoanhasan/mdredoanhasan/main/assets/banner.svg" alt="Redoan Hasan - Full Stack Web Developer" width="100%" />
 </p>
 
 <p align="center">
