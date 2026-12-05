@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-22c55e?style=for-the-badge&logo=statuspage&logoColor=white" alt="Open to work" />
   <img src="https://img.shields.io/badge/Location-Bangladesh-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-  <img src="https://komarev.com/ghpvc/?username=mdredoanhasan&label=Profile%20Views&color=2563eb&style=for-the-badge" alt="Profile views" />
+  <!-- <img src="https://komarev.com/ghpvc/?username=mdredoanhasan&label=Profile%20Views&color=2563eb&style=for-the-badge" alt="Profile views" /> -->
 </p>
 
 <p align="center">
