@@ -126,22 +126,6 @@ A role-based tuition marketplace connecting students and tutors.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
-  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" />
-  <img height="180" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" width="60%" />
-</p>
-
 ## 🤝 Let's Connect
 
 I'm open to junior full stack roles, internships and collaborations. If something here caught your eye, I'd love to talk!
